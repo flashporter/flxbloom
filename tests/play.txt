@@ -1,0 +1,3 @@
+# toggle the effect off at frame 200
+200 btn A down
+204 btn A up

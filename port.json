@@ -1,0 +1,18 @@
+{
+  "_about": "Settings read by FlashPorter's tools/port.py (docs/PORTING_GUIDE.md); \"translated\": how the game is translated, \"3ds\": what belongs to that console.",
+  "name": "flxbloom",
+  "title": "FlxBloom",
+  "description": "A very simple light bloom demo",
+  "author": "Adam Atomic / FlashPorter",
+  "original_repo": "AdamAtomic/FlxBloom",
+  "asset_root": "original/src",
+  "3ds": {
+    "keys": [
+      ["A", 32, null, null],
+      ["B", 32, null, null],
+      ["X", 32, null, null],
+      ["Y", 32, null, null],
+      ["TOUCH", 32, null, null]
+    ]
+  }
+}

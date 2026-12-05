@@ -1,0 +1,11 @@
+{
+  "why": "the game's texts name keyboard keys or the mouse; on the console they name its buttons (port.json keys). ADAPTATION: the console has no keyboard and no mouse.",
+  "code": [
+    {
+      "was": "press space to toggle",
+      "now": "press A to toggle",
+      "in": "PlayState",
+      "why": "Space is A"
+    }
+  ]
+}

@@ -52,7 +52,7 @@ void PlayState_create(PlayState *self)
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)text);
 	/* This is the sprite we're going to use to help with the light bloom effect */
 	/* First, we're going to initialize it to be a fraction of the screens size */
-	AS3_STORE_WB(FlxSprite *, self->_fx, FlxSprite_new(0, 0, NULL));
+	AS3_STORE_FIELD(FlxSprite *, self, self->_fx, FlxSprite_new(0, 0, NULL));
 	FlxSprite_makeGraphic((FlxSprite *)self->_fx, AS3_UINT(((Number)FlxG_width / self->_bloom)), AS3_UINT(((Number)FlxG_height / self->_bloom)), 0, true, NULL);
 	FlxSprite_setOriginToCorner((FlxSprite *)self->_fx);
 	/* Zero out the origin so scaling goes from top-left, not from center */

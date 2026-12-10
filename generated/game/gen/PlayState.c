@@ -40,14 +40,18 @@ void PlayState_create(PlayState *self)
 	FlxParticle *particle = NULL;
 	As3List *colors = NULL;
 	uint32_t i = 0;
-	As3List *_t1;
-	int32_t _t2;
+	Number _t1;
+	Number _t2;
+	uint32_t _t3;
+	const char *_t4;
+	As3List *_t5;
+	int32_t _t6;
 	AS3_SELF(self);
 	/* Title text, nothing crazy here! */
 	text = FlxText_new(((Number)FlxG_width / 4), (((Number)FlxG_height / 2) - 20), AS3_UINT(((Number)FlxG_width / 2)), "FlxBloom", true);
 	FlxText_setFormat((FlxText *)text, NULL, 32, FlxG_WHITE, "center", 0);
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)text);
-	text = FlxText_new(((Number)FlxG_width / 4), (((Number)FlxG_height / 2) + 20), AS3_UINT(((Number)FlxG_width / 2)), "press A to toggle", true);
+	text = (_t1 = ((Number)FlxG_width / 4), _t2 = (((Number)FlxG_height / 2) + 20), _t3 = AS3_UINT(((Number)FlxG_width / 2)), _t4 = NativeText_lang("PlayState.create#3", "press space to toggle"), FlxText_new(_t1, _t2, _t3, _t4, true));
 	FlxText_setFormat((FlxText *)text, NULL, 16, FlxG_BLUE, "center", 0);
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)text);
 	/* This is the sprite we're going to use to help with the light bloom effect */
@@ -83,7 +87,7 @@ void PlayState_create(PlayState *self)
 	colors = LIST(any_num(FlxG_BLUE), any_num((((int32_t)(FlxG_BLUE) | (int32_t)(FlxG_GREEN)))), any_num(FlxG_GREEN), any_num((((int32_t)(FlxG_GREEN) | (int32_t)(FlxG_RED)))), any_num(FlxG_RED));
 	for (i = 0; i < particles; i++) {
 		particle = FlxParticle_new();
-		FlxSprite_makeGraphic((FlxSprite *)particle, 32, 32, AS3_UINT(any_to_num((_t1 = colors, _t2 = AS3_INT((FlxG_random() * AS3_NN(As3List *, colors)->length)), List_get(_t1, _t2)))), false, NULL);
+		FlxSprite_makeGraphic((FlxSprite *)particle, 32, 32, AS3_UINT(any_to_num((_t5 = colors, _t6 = AS3_INT((FlxG_random() * AS3_NN(As3List *, colors)->length)), List_get(_t5, _t6)))), false, NULL);
 		AS3_NN(FlxParticle *, particle)->exists = false;
 		FlxGroup_add((FlxGroup *)emitter, (FlxBasic *)particle);
 	}

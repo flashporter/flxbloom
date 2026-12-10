@@ -158,8 +158,7 @@ names no source defines (ReferenceError #1065 when reached, as in Flash Player):
 
 untranslated places (AS2C_TODO): 0
 
-texts changed by port/texts.json "code": 1 of 1
-  'press space to toggle' -> 'press A to toggle': PlayState.as:23
+texts by id (port/lang): 1 of 1 named ids are in the code
 
 engine functions that are called but not declared in the engine headers: 0
 

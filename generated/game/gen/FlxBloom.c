@@ -21,6 +21,7 @@ static const GameVT FlxBloom_gvt = {
 	.DisplayObject_contentCacheKey = (void *)Sprite_contentCacheKey,
 	.DisplayObject_pixelContent = (void *)Sprite_pixelContent,
 	.DisplayObject_contentRecordable = (void *)Sprite_contentRecordable,
+	.DisplayObject_drawContent = (void *)Sprite_drawContent,
 	.EventDispatcher_holdsMethodsWeakly = (void *)EventDispatcher_holdsMethodsWeakly,
 	.IEventDispatcher_addEventListener = (void *)DisplayObject_addEventListener,
 	.IEventDispatcher_removeEventListener = (void *)DisplayObject_removeEventListener,
@@ -43,7 +44,6 @@ static const As3GcRef FlxBloom_gcRefs[] = {
 	{(uint16_t)offsetof(FlxBloom, accessibilityProperties), 1},
 	{(uint16_t)offsetof(FlxBloom, scale9Grid), 0},
 	{(uint16_t)offsetof(FlxBloom, _cacheBd), 0},
-	{(uint16_t)offsetof(FlxBloom, _cacheM), 0},
 	{(uint16_t)offsetof(FlxBloom, _ct), 0},
 	{(uint16_t)offsetof(FlxBloom, focusRect), 1},
 	{(uint16_t)offsetof(FlxBloom, contextMenu), 1},
@@ -67,7 +67,7 @@ const As3Class FlxBloom_class = {
 	"FlxBloom", &FlxGame_class, (void *(*)(void))FlxBloom_new,
 	.gvt = &FlxBloom_gvt,
 	.gcRefs = FlxBloom_gcRefs,
-	.gcRefCount = 33,
+	.gcRefCount = 32,
 };
 
 FlxBloom *FlxBloom_new(void)

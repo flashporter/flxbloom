@@ -95,7 +95,7 @@ void PlayState_create(PlayState *self)
 	colors = LIST(any_num(FlxG_BLUE), any_num((((int32_t)(FlxG_BLUE) | (int32_t)(FlxG_GREEN)))), any_num(FlxG_GREEN), any_num((((int32_t)(FlxG_GREEN) | (int32_t)(FlxG_RED)))), any_num(FlxG_RED));
 	for (i = 0; i < particles; i++) {
 		particle = FlxParticle_new();
-		FlxSprite_makeGraphic((FlxSprite *)particle, 32, 32, AS3_UINT(any_to_num((_t5 = colors, _t6 = AS3_INT((FlxG_random() * AS3_NN(As3List *, colors)->length)), List_get(_t5, _t6)))), false, NULL);
+		FlxSprite_makeGraphic((FlxSprite *)particle, 32, 32, AS3_UINT(any_to_num((_t5 = colors, _t6 = AS3_INT((FlxG_random() * List_length(AS3_NN(As3List *, colors)))), List_get(_t5, _t6)))), false, NULL);
 		AS3_NN(FlxParticle *, particle)->exists = false;
 		FlxGroup_add((FlxGroup *)emitter, (FlxBasic *)particle);
 	}

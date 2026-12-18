@@ -44,6 +44,7 @@ static const As3GcRef FlxBloom_gcRefs[] = {
 	{(uint16_t)offsetof(FlxBloom, accessibilityProperties), 1},
 	{(uint16_t)offsetof(FlxBloom, scale9Grid), 0},
 	{(uint16_t)offsetof(FlxBloom, _clipBd), 0},
+	{(uint16_t)offsetof(FlxBloom, _filterBd), 0},
 	{(uint16_t)offsetof(FlxBloom, _cacheBd), 0},
 	{(uint16_t)offsetof(FlxBloom, _ct), 0},
 	{(uint16_t)offsetof(FlxBloom, focusRect), 1},
@@ -68,7 +69,7 @@ const As3Class FlxBloom_class = {
 	"FlxBloom", &FlxGame_class, (void *(*)(void))FlxBloom_new,
 	.gvt = &FlxBloom_gvt,
 	.gcRefs = FlxBloom_gcRefs,
-	.gcRefCount = 33,
+	.gcRefCount = 34,
 };
 
 FlxBloom *FlxBloom_new(void)
